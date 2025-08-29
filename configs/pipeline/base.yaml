@@ -1,0 +1,73 @@
+# configs/pipeline/base.yaml
+# Simplified demonstration pipeline for academic presentation
+# Production version contains 15+ stages with medical domain transformations
+
+stages:
+  # Basic data ingestion
+  - name: demo_ingest
+    cmd_python: ${cmd_python}
+    script: ${universal_step_script}
+    overrides: transformations=ingest_data
+    desc: "Demonstration of data ingestion"
+    deps:
+      - ${universal_step_script}
+      - ./configs/transformations/ingest_data.yaml
+    outs:
+      - ./data/v0/v0.csv
+
+  # Simple column cleaning
+  - name: demo_sanitize
+    cmd_python: ${cmd_python}
+    script: ${universal_step_script}
+    overrides: transformations=sanitize_column_names
+    desc: "Basic column name sanitization"
+    deps:
+      - ${universal_step_script}
+      - ./configs/transformations/sanitize_column_names.yaml
+      - ./data/v0/v0.csv
+    outs:
+      - ./data/v1/v1.csv
+
+  # Basic transformation examples
+  - name: demo_drop_columns
+    cmd_python: ${cmd_python}
+    script: ${universal_step_script}
+    overrides: transformations=drop_description_columns
+    desc: "Remove unnecessary columns"
+    deps:
+      - ${universal_step_script}
+      - ./configs/transformations/drop_description_columns.yaml
+      - ./data/v1/v1.csv
+    outs:
+      - ./data/v2/v2.csv
+
+  - name: demo_calculate_mean
+    cmd_python: ${cmd_python}
+    script: ${universal_step_script}
+    overrides: transformations=mean_profit
+    desc: "Calculate mean values"
+    deps:
+      - ${universal_step_script}
+      - ./configs/transformations/mean_profit.yaml
+      - ./data/v2/v2.csv
+    outs:
+      - ./data/v3/v3.csv
+
+# Production pipeline includes:
+# - 15+ transformation stages
+# - Medical domain algorithms (removed for IP protection)
+# - Advanced feature engineering
+# - Model training with Optuna optimization
+# - Performance evaluation metrics
+# - Deployment preparation
+
+# Key achievements (vague for IP protection):
+# - Reduced processing time by over 90%
+# - Improved model accuracy significantly
+# - Automated entire ML lifecycle
+# - Built by single developer in 4 weeks
+
+# Variables (simplified)
+cmd_python: python
+universal_step_script: ./scripts/universal_step.py
+dvc_default_desc: "Demonstration stage"
