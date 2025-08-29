@@ -1,0 +1,7 @@
+[core]
+    autostage = true
+    remote = s3_dvc
+    checksum_jobs = 5
+['remote "s3_dvc"']
+    url = s3://ghcicd/dvc
+    jobs = 5

@@ -1,0 +1,40 @@
+ACADEMIC AND RESEARCH USE LICENSE
+
+Copyright (c) 2025 Tobias Klein
+
+This software and associated documentation files (the "Software") are provided
+for ACADEMIC AND RESEARCH PURPOSES ONLY.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this Software for non-commercial research and educational purposes only,
+subject to the following conditions:
+
+1. ACADEMIC USE ONLY: The Software may only be used for non-commercial academic
+   research, education, and evaluation purposes.
+
+2. NO COMMERCIAL USE: Commercial use of any kind is strictly prohibited without
+   prior written permission from the copyright holder. Commercial use includes,
+   but is not limited to:
+   - Use in commercial products or services
+   - Use by commercial entities for business operations
+   - Consulting or contracting work
+   - Any use that generates revenue
+
+3. ATTRIBUTION: Any academic publications or presentations using this Software
+   must cite:
+   "Klein, T. (2025). Killing Configuration Debt with a Single-Source, 
+   DVC-Driven Pipeline. MLOps25 Workshop @ ECAI 2025."
+
+4. NO WARRANTY: THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+
+5. MEDICAL DOMAIN ALGORITHMS: Certain medical domain-specific algorithms and
+   transformations have been removed from this public version for IP protection.
+   
+6. CONTACT FOR COMMERCIAL LICENSE: For commercial use or access to the complete
+   implementation, contact: [your email]
+
+By using this Software, you agree to these terms. If you do not agree to these
+terms, do not use this Software.
+
+For the complete production implementation with medical domain optimizations,
+please contact the author for licensing options.

@@ -1,0 +1,46 @@
+**/.DS_Store
+# Ignore any YYYY-MM-DD named directory under outputs that has hydra logs in it.
+**/outputs/[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]/
+**/.ipynb_checkpoints/**
+**/.virtual_documents/**
+*.tmp
+*.tsv
+*.csv
+*.tfevents
+*.pkl
+*.json
+*.bak
+*.log
+!logs/runs/2025-04-21_*.log
+!logs/pipeline/2025-04-21_11-20-11.log
+
+# Visualization outputs
+*.png
+!examples/*.png
+*.jpeg
+*.pdf
+*.tiff
+files/
+.troubleshoot/
+troubleshoot/
+portfolio_article
+.ruff_cache/
+.mypy_cache/
+.prefectignore
+notebooks/
+TODO.txt
+bin/
+gather_content/
+.envrc
+.env
+**/.null-ls*.py
+/logs/runs/2025-04-23_14-05-11/
+logs/runs/
+mlruns/
+portfolio_medical_drg_ny_gh_ny_311.egg-info/
+dependencies/**/__pycache__/
+
+# Terraform
+infra/terraform/*/.terraform/
+infra/terraform/*/terraform.tfstate*
+infra/terraform/*/terraform.tfvars
